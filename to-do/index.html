@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>나의 할 일 목록</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1 class="title">나의 할 일 목록</h1>
+
+    <!-- 입력 영역 -->
+    <div class="input-row">
+      <input
+        type="text"
+        class="todo-input"
+        placeholder="할 일을 입력하세요"
+      />
+      <button class="add-btn">추가</button>
+    </div>
+
+    <!-- 할 일 개수 표시 -->
+    <p class="todo-count"></p>
+
+    <!-- 필터 버튼 -->
+    <div class="filter-row">
+      <button class="filter-btn active" data-filter="all">전체</button>
+      <button class="filter-btn" data-filter="active">진행중</button>
+      <button class="filter-btn" data-filter="done">완료</button>
+    </div>
+
+    <!-- 할 일 목록: render()가 동적으로 채움 -->
+    <ul class="todo-list"></ul>
+
+    <!-- 완료된 항목 일괄 삭제 -->
+    <button class="clear-done-btn" disabled>완료된 항목 삭제</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
